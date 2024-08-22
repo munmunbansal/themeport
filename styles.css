@@ -1,0 +1,325 @@
+/* body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+    overflow-x: hidden;
+}
+
+nav {
+    background: rgba(0, 0, 0, 0.5);
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 15px 0;
+    display: block;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ff6347;
+}
+
+section {
+    min-height: 100vh;
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#home {
+    background-image: url('background-image.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    position: relative;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.floating-text {
+    font-size: 2rem;
+    animation: float 3s infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translatey(0px); }
+    50% { transform: translatey(-20px); }
+}
+
+.profile-image img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 4px solid white;
+    margin-top: 20px;
+}
+
+#about, #work, #contact {
+    background: #f0f0f0;
+    color: #333;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 1.2rem;
+    max-width: 800px;
+    line-height: 1.6;
+}
+
+.video-container {
+    margin: 20px 0;
+}
+
+video {
+    max-width: 100%;
+    height: auto;
+}
+
+form {
+    max-width: 500px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+input, textarea {
+    margin: 10px 0;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    background: #333;
+    color: white;
+    font-size: 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #ff6347;
+} */
+
+
+
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+    overflow-x: hidden;
+}
+
+nav {
+    background: rgba(223, 205, 205, 0.5);
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: rgb(221, 221, 221);
+    text-decoration: none;
+    font-weight: 700;
+    padding: 15px 0;
+    display: block;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #99675e;
+}
+
+section {
+    min-height: 100vh;
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#home {
+    background-image: url('Free Vector _ Abstract technological background copy.jpeg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    position: relative;
+   
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.floating-text {
+    font-size: 5rem;
+    animation: float 3s infinite;
+    font-family: myFont;
+}
+
+@keyframes float {
+    0%, 100% { transform: translatey(0px); }
+    50% { transform: translatey(-20px); }
+}
+
+.profile-image img {
+    width: 300px;
+    height: 300px;
+    left: 1000px;
+    /* border-radius: 50%; */
+    border: 4px solid white;
+   
+    margin-top: 10px;
+}
+@font-face{
+    font-family: myFont;
+    src:url(fonts/Detourne.ttf);
+}
+
+#about   {
+    background: #cdcdcd;
+    color: #f3f3f3;
+    /* text-align: center; */
+    padding: 100px 20px;
+    background-image: url('download (5).jpeg');
+    background-size: cover;
+    font-family: myFont;
+   
+    
+}
+#work{
+    background: #cdcdcd;
+    color: #f3f3f3;
+    /* text-align: center; */
+    padding: 100px 20px;
+   background-color: black;
+  
+    font-family: myFont;
+}
+#contact{
+    background: #8b1212;
+    color: #fff9f9;
+    /* text-align: center; */
+    padding: 100px 20px;
+    background-image: url('Developer programmer-Программист-разработчик (1).jpeg');
+    background-size:contain;
+    font-family: myFont;
+    
+}
+
+h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 1.2rem;
+    max-width: 800px;
+    line-height: 1.6;
+}
+
+.video-container {
+    margin: 20px 0;
+}
+
+video {
+    max-width: 100%;
+    height: auto;
+}
+
+form {
+    max-width: 500px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+input, textarea {
+    margin: 10px 0;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    background: #333;
+    color: white;
+    font-size: 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #ff6347;
+}
